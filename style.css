@@ -1,0 +1,206 @@
+body{
+    background-color:  hsl(0, 16%, 93%);
+}
+.main{ 
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 40px;
+   
+}
+.photo{
+    width: 100px;
+    float: left;
+}
+.child1 ul li{
+    float: left;
+    list-style-type: none;
+    margin-left: 20px;
+    
+}
+.child2{
+    display: flex;
+}
+.btn{
+    border-radius: 20px;
+   height: 30px;
+   background-color: hsl(180, 66%, 49%);
+   color: white;
+}
+.container1{
+    margin-left: 200px;
+}
+.main2{
+    display: flex;
+      justify-content: space-around;
+}
+.button{
+    background-color: hsl(180, 66%, 49%);
+   color: white;
+   border-radius: 19px;
+   border: none;
+   height: 30px;
+   width: 100px;
+}
+.img{
+    width: 500px;
+}
+ 
+.jgufi3{
+    background-color:hsl(257, 27%, 26%);
+    width: 900px;
+    height: 90px;
+   border-radius: 5px;
+  margin-left: 300px;
+}
+.input{
+    width: 700px;
+    height: 30px;
+    border-radius: 9px;
+   margin-top: 30px;
+   margin-left: 20px;
+}
+.jl{
+    background-color:  hsl(180, 66%, 49%);
+    color: white;
+    border-radius: 9px;
+    border: none;
+    height: 40px;
+    width: 100px;
+}
+.name{
+    text-align: center;
+}
+.main3{
+    display: flex;
+    gap: 30px;
+  
+}
+.number1{
+    background-color: white;
+ 
+}
+.number2{
+    background-color: white;
+    gap: 20px;
+}
+.number3{
+    background-color: white;
+}
+
+
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.btn {
+  background: hsl(180, 66%, 49%);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.boost-section {
+  background: hsl(257, 27%, 26%);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.footer {
+  background: black;
+  color: white;
+  padding: 50px 0;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-logo img {
+  filter: invert(1);
+}
+
+.footer-links li {
+  color: gray;
+  margin-top: 8px;
+}
+
+.socials ul {
+  display: flex;
+  gap: 15px;
+}
+
+
+
+.main3 {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  position: relative;
+  margin-top: 60px;
+}
+
+.main3::before {
+  content: "";
+  position: absolute;
+  top: 130px;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: hsl(180, 66%, 49%);
+}
+
+.number1,
+.number2,
+.number3 {
+  background: white;
+  padding: 60px 25px 30px;
+  border-radius: 8px;
+  position: relative;
+  flex: 1;
+}
+
+.number2 {
+  margin-top: 35px;
+}
+
+.number3 {
+  margin-top: 70px;
+}
+
+.number1 img,
+.number2 img,
+.number3 img {
+  background:  hsl(257, 27%, 26%);
+  padding: 15px;
+  border-radius: 50%;
+  position: absolute;
+  top: -30px;
+  left: 25px;
+}
+
+.number1 h3,
+.number2 h4,
+.number3 h5 {
+  font-size: 18px;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+.number1 p,
+.number2 p,
+.number3 p {
+  color: gray;
+  font-size: 14px;
+}
